@@ -231,7 +231,7 @@ h2 em {
   border: 1px solid #504858;
   background:
     linear-gradient(180deg, rgba(23, 26, 45, 0.16), rgba(23, 23, 25, 0.35)),
-    url('assets/nusantara-night.png') center/cover #171a2d;
+    url('assets/nusantara-night.jpg') center/cover #171a2d;
 }
 .hero-art:before,
 .hero-art:after {
@@ -750,6 +750,11 @@ body {
   grid-template-columns: 0.78fr 1.22fr;
   gap: 0;
 }
+/* The full-bleed hero image can extend into the scrollbar gutter. */
+main {
+  overflow-x: clip;
+}
+
 .hero::before {
   content: '';
   position: absolute;
@@ -767,7 +772,7 @@ body {
       rgba(23, 23, 25, 0.35) 72%,
       rgba(23, 23, 25, 0.5) 100%
     ),
-    url('assets/nusantara-night.png') center/cover #292827;
+    url('assets/nusantara-night.jpg') center/cover #292827;
   pointer-events: none;
 }
 .hero-copy {
@@ -932,7 +937,7 @@ footer {
         rgba(23, 23, 25, 0.7) 46%,
         rgba(23, 23, 25, 0.48) 100%
       ),
-      url('assets/nusantara-night.png') center bottom/auto 100% #292827;
+      url('assets/nusantara-night.jpg') center bottom/auto 100% #292827;
   }
   .hero-copy {
     padding: 0;
@@ -1057,5 +1062,71 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .service-flip .service-card {
     transition: none;
+  }
+}
+
+.support-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.support-services article,
+.faq details {
+  border: 1px solid var(--line);
+  padding: 1rem;
+}
+
+.support-services h3,
+.faq p {
+  margin: 0;
+}
+
+.faq details + details {
+  margin-top: .5rem;
+}
+
+.faq details p {
+  margin-top: .75rem;
+}
+
+.faq summary {
+  cursor: pointer;
+}
+
+.contact-summary {
+  padding-top: 1.5rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-summary a,
+.support-services a,
+#brief-preview a {
+  text-decoration: underline;
+}
+
+:where(a, button, summary, select, input, textarea):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.enquiry [hidden] {
+  display: none;
+}
+
+#brief-preview {
+  min-inline-size: 0;
+  margin: 1rem 0 0;
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 400px) {
+  .footer-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-nav {
+    align-items: flex-start;
   }
 }

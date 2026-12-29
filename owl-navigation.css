@@ -189,7 +189,7 @@
   position: absolute;
   z-index: 1;
   top: 50px;
-  left: 350px;
+  left: min(350px, 47%);
   width: 50%;
   height: auto;
   transform: rotate(12deg);

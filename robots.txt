@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /wazoBytePort/
+Sitemap: https://wazo-byte.github.io/wazoBytePort/sitemap.xml
