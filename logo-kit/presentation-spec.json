@@ -1,0 +1,39 @@
+{
+  "brand": "Wazo-byte",
+  "tagline": "Build. Deploy. Improve.",
+  "brief": "Web and software development for creators, students and small businesses.",
+  "adjectives": [
+    "creative",
+    "technical",
+    "approachable",
+    "independent"
+  ],
+  "industry": "software",
+  "nav": [
+    "Services",
+    "Portfolio",
+    "Contact"
+  ],
+  "brand_color": "#d6b47b",
+  "tile_color": "#171719",
+  "greyscale": false,
+  "final": true,
+  "concepts": [
+    {
+      "name": "Owl Tile",
+      "symbol": "wazo-byte-symbol.svg",
+      "lockup": "wazo-byte-horizontal.svg",
+      "stacked": "wazo-byte-stacked.svg",
+      "symbol_on_tile": "wazo-byte-symbol-mono-d6b47b.svg",
+      "symbol_on_dark": "wazo-byte-symbol-mono-d6b47b.svg",
+      "lockup_on_dark": "wazo-byte-horizontal-gold.svg",
+      "idea": "A pixel owl face anchors the workshop mascot in a compact mark.",
+      "rationale": [
+        "A stepped silhouette fits the pixel-art setting.",
+        "One-colour artwork works across light and dark surfaces.",
+        "An outlined pixel wordmark needs no font files."
+      ]
+    }
+  ],
+  "recommendation": "Owl Tile pairs with the site mascot while remaining legible at small sizes."
+}
